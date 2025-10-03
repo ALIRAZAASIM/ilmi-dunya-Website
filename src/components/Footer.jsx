@@ -7,6 +7,7 @@ import {
   Youtube,
   Twitter,
 } from "lucide-react";
+import { Link } from "react-router-dom";
 import React from "react";
 export default function Footer() {
   return (
@@ -54,9 +55,21 @@ export default function Footer() {
         <div>
           <h3 className="font-semibold mb-3">Categories</h3>
           <ul className="space-y-4 text-sm font-light cursor-pointer">
-            <li>The Knowledge</li>
-            <li>The Innovation</li>
-            <li>The Leadership</li>
+            <li>
+              <Link to="/KnowledgeSection" className="hover:text-cyan-600">
+                The Knowledge
+              </Link>
+            </li>
+            <li>
+              <Link to="/KnowledgeSection" className="hover:text-cyan-600">
+                The Innovation
+              </Link>
+            </li>
+            <li>
+              <Link to="/KnowledgeSection" className="hover:text-cyan-600">
+                The Leadership
+              </Link>
+            </li>
           </ul>
         </div>
 

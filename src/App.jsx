@@ -34,20 +34,24 @@
 
 // export default App;
 import { Routes, Route } from "react-router-dom";
+import ScrollToTop from "./components/ScrollToTop";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Apply from "./pages/Apply";
 import React from "react";
 import PurchaseCourse from "./components/Courses/PurchaseCourses";
+import KnowledgeSection from "./components/KnowledgeSection";
 function App() {
   return (
     <>
       <Navbar />
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/apply" element={<Apply />} />
         <Route path="/purchase" element={<PurchaseCourse />} />
+        <Route path="/KnowledgeSection" element={<KnowledgeSection />} />
       </Routes>
       <Footer />
     </>
