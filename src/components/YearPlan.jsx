@@ -4,7 +4,6 @@ const YearPlan = () => {
   return (
     <section className="w-full bg-white py-16 px-4 md:px-16">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-        {/* LEFT: Big Title */}
         <div className="text-center md:text-left">
           <h1 className="font-bold leading-tight">
             <span className="block text-6xl sm:text-7xl md:text-8xl lg:text-8xl text-black">
@@ -19,7 +18,6 @@ const YearPlan = () => {
           </h1>
         </div>
 
-        {/* RIGHT: Paragraph */}
         <div>
           <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-800 font-normal text-left leading-relaxed">
             At <span className="font-semibold">Ilmi Dunya</span>, we envision

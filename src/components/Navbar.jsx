@@ -26,7 +26,6 @@ export default function Navbar() {
 
   return (
     <nav className="bg-black text-white">
-      {/* Top bar */}
       <div className="hidden md:flex justify-between items-center px-6 py-2 text-sm border-b border-gray-700">
         <span>+92-123-4567890</span>
         <span>youremail@gmail.com</span>
@@ -39,10 +38,7 @@ export default function Navbar() {
           <span>Log In / Register</span>
         </Link>
       </div>
-
-      {/* Main navbar */}
       <div className="flex items-center justify-between px-6 py-4">
-        {/* Logo */}
         <Link to="/" className="text-2xl font-bold flex items-center gap-2">
           <h1 className="font-['Montserrat'] font-extrabold text-4xl">
             I<span className="text-cyan-600">L</span>M
@@ -50,7 +46,6 @@ export default function Navbar() {
           </h1>
         </Link>
 
-        {/* Desktop Links */}
         <div className="hidden md:flex items-center gap-10 font-medium">
           <Link to="/" className="hover:text-cyan-600">
             Home
@@ -81,7 +76,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Menu */}
       {isOpen && (
         <div className="md:hidden flex flex-col items-start gap-4 px-6 pb-4 bg-black border-t border-gray-700">
           <Link to="/" className="hover:text-teal-400">

@@ -5,12 +5,11 @@ export default function InstructorSection() {
   return (
     <section className="bg-white py-16">
       <div className="max-w-6xl mx-auto px-6 text-center">
-        {/* Heading */}
         <h2 className="text-3xl md:text-4xl font-extrabold font-['Montserrat'] text-gray-900">
           Inspire Students <span className="text-cyan-600">Worldwide</span> as
           an Online Instructor!
         </h2>
-        {/* Paragraph */}
+
         <p className="mt-6 text-base md:text-lg text-gray-600 font-['Poppins'] leading-relaxed  mx-auto">
           Join the ranks of our highly respected instructors at Ilmi Dunya and
           play a key role in our global mission to make quality education
@@ -23,9 +22,8 @@ export default function InstructorSection() {
           future for learners everywhere. With your expertise and dedication,
           you can make a lasting impact on the lives of students worldwide.
         </p>
-        {/* Features Row */}
+
         <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
-          {/* Feature 1 */}
           <div className="flex items-start gap-4">
             <BookOpen className="text-cyan-600 w-10 h-10 flex-shrink-0" />
             <div>
@@ -39,7 +37,6 @@ export default function InstructorSection() {
             </div>
           </div>
 
-          {/* Feature 2 */}
           <div className="flex items-start gap-4">
             <Lightbulb className="text-cyan-600 w-10 h-10 flex-shrink-0" />
             <div>
@@ -53,7 +50,6 @@ export default function InstructorSection() {
             </div>
           </div>
 
-          {/* Feature 3 */}
           <div className="flex items-start gap-4">
             <Award className="text-cyan-600 w-10 h-10 flex-shrink-0" />
             <div>

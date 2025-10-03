@@ -70,8 +70,6 @@ export default function Footer() {
             <li>Privacy Policy</li>
           </ul>
         </div>
-
-        {/* Learn More */}
         <div>
           <h3 className="font-semibold mb-3 ">Learn More</h3>
           <ul className="space-y-4 text-sm font-light cursor-pointer">
@@ -83,7 +81,6 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom Line */}
       <div className="border-t border-gray-600 mt-8 pt-4 text-center text-sm text-gray-400">
         {/* © {new Date().getFullYear()} ILMI DUNYA Academia. All rights reserved. */}
       </div>

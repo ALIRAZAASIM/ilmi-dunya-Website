@@ -6,7 +6,6 @@ export default function EmpowerSection() {
   return (
     <section className="w-full bg-white py-10 px-6 md:px-16">
       <div className="mx-auto grid md:grid-cols-2 gap-10 items-start relative">
-        {/* LEFT: background image */}
         <div
           className="h-[300px] md:h-[620px] "
           style={{
@@ -17,9 +16,7 @@ export default function EmpowerSection() {
           }}
         />
 
-        {/* RIGHT CONTENT */}
         <div className="flex flex-col relative -ml-2 md:-ml-20 mt-2">
-          {/* Heading */}
           <h2 className="text-gray-800 text-2xl md:text-3xl font-extrabold">
             Empower Your Future With <br />
             <span className="text-cyan-600 font-extrabold text-4xl md:text-6xl">
