@@ -6,7 +6,6 @@ import EmpowerSection from "../components/EmpowerSection";
 import TeachWithUs from "../components/TeachWithUs";
 import FeaturedCourses from "../components/Courses/FeaturedCourses";
 import PurchaseCourses from "../components/Courses/PurchaseCourses";
-
 function Home() {
   return (
     <>

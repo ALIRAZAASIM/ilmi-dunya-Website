@@ -42,6 +42,7 @@ import Apply from "./pages/Apply";
 import React from "react";
 import PurchaseCourse from "./components/Courses/PurchaseCourses";
 import KnowledgeSection from "./components/KnowledgeSection";
+import DashboardNavbar from "./components/StudentDashboard/Navbar";
 function App() {
   return (
     <>
@@ -52,6 +53,7 @@ function App() {
         <Route path="/apply" element={<Apply />} />
         <Route path="/purchase" element={<PurchaseCourse />} />
         <Route path="/KnowledgeSection" element={<KnowledgeSection />} />
+        <Route path="/StudentDashboard" element={<DashboardNavbar />} />
       </Routes>
       <Footer />
     </>

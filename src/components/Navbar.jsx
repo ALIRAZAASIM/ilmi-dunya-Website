@@ -31,7 +31,7 @@ export default function Navbar() {
         <span>youremail@gmail.com</span>
         <span>Time Zone: Asia/Karachi | {time}</span>
         <Link
-          to="/Apply"
+          to="/StudentDashboard"
           className="flex items-center gap-1 hover:text-teal-400"
         >
           <LogIn size={18} />
