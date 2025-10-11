@@ -1,11 +1,11 @@
 import React from "react";
 import Header from "../components/Student/Header";
-import DashboardLayout from "../components/Student/DashboardLayout";
 import Sidebar from "../components/Student/Sidebar";
+import MyCourse from "../components/Student/MyCourse";
 function StudentDashboard() {
   return (
     <>
-      <DashboardLayout />
+      <MyCourse />
     </>
   );
 }

@@ -8,7 +8,6 @@ const Sidebar = ({ activeLink, onLinkClick }) => {
     "My Courses",
     "My Quizzes",
     "My Assignment",
-    "Your Experience",
     "Help & Support",
   ];
 

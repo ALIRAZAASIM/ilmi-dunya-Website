@@ -168,7 +168,9 @@ const Header = ({ title, userProfilePic, onProfilePicChange }) => {
 
         {/* Main Content Title */}
         <div className="flex-1 px-4 py-3 flex items-center">
-          <h1 className="text-xl font-semibold text-gray-900">{title}</h1>
+          <h1 className="text-3xl font-bold text-gray-900 border-b-2 border-cyan-600 inline-block pb-1">
+            {title}
+          </h1>
           {/* The blue underline for 'My Courses' from the image */}
           {title === "My Courses" && (
             <div className="absolute top-0 left-0 w-full"></div>
